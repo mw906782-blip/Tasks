@@ -8,7 +8,7 @@ const Reactjs = () => {
              <div class="p-10 flex justify-evenly flex-wrap gap-x-2 gap-y-10">        
                 <div class="flex flex-col justify-start gap-14 w-65 h-55 bg-white/10 border border-white/30 shadow-lg backdrop-blur-12px rounded-2xl transition-transform duration-700 hover:-translate-y-4">
                 <div class="text-center pt-3">
-                    <h1 class="text-white text-2xl font-bold">Day-5</h1>
+                    <h1 class="text-white text-2xl font-bold">Day-8</h1>
                 </div>
                 <div class="flex justify-evenly">
                     <h1 class="text-white text-2xl font-bold">Task-1</h1>
