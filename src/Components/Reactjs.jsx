@@ -1,25 +1,23 @@
-import { Link } from "react-router-dom"
+import { Link } from "react-router-dom";
 
-const Reactjs = () => {
-  return (
-    <>
-    <section class="min-h-screen bg-linear-to-r from-slate-950 via-sky-600 to-cyan-400">
-        <section> 
-             <div class="p-10 flex justify-evenly flex-wrap gap-x-2 gap-y-10">        
-                <div class="flex flex-col justify-start gap-14 w-65 h-55 bg-white/10 border border-white/30 shadow-lg backdrop-blur-12px rounded-2xl transition-transform duration-700 hover:-translate-y-4">
-                <div class="text-center pt-3">
-                    <h1 class="text-white text-2xl font-bold">Day-8</h1>
-                </div>
-                <div class="flex justify-evenly">
-                    <h1 class="text-white text-2xl font-bold">Task-1</h1>
-                    <Link to="/Day8task1" className="inline-block text-center text-white text-xl font-bold bg-white/10 border border-white/30 shadow-lg backdrop-blur-12px w-20 rounded-xl transition-transform duration-600 hover:translate-x-3">View</Link>
-                </div>
-                </div>
-                </div>
-        </section>
+const Reactjs = () => (
+  <main className="page-shell lessons-page">
+    <div className="color-orb orb-a" aria-hidden="true" />
+    <div className="color-orb orb-b" aria-hidden="true" />
+    <header className="topbar">
+      <Link className="back-link" to="/" aria-label="Back home">&#8592;</Link>
+    </header>
+    <section className="lessons-content">
+      <h1 className="lessons-title">React<br /><span>Revision</span><i>.</i></h1>
+      <div className="lesson-grid">
+        <Link to="/Day8task1" className="lesson-card">
+          <span className="lesson-number">08</span>
+          <span className="lesson-title">Day-8 <b>Task-1</b></span>
+          <span className="lesson-action">View <i aria-hidden="true">&#8599;</i></span>
+        </Link>
+      </div>
     </section>
-    </>
-  )
-}
+  </main>
+);
 
-export default Reactjs
+export default Reactjs;
