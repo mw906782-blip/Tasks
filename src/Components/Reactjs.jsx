@@ -16,6 +16,13 @@ const Reactjs = () => (
           <span className="lesson-action">View <i aria-hidden="true">&#8599;</i></span>
         </Link>
       </div>
+      <div className="lesson-grid">
+        <Link to="/Day9task1" className="lesson-card">
+          <span className="lesson-number">09</span>
+          <span className="lesson-title">Day-9 <b>Task-1</b></span>
+          <span className="lesson-action">View <i aria-hidden="true">&#8599;</i></span>
+        </Link>
+      </div>
     </section>
   </main>
 );
