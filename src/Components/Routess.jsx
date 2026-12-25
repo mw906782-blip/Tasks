@@ -12,6 +12,9 @@ import Day11task3 from "../React/Day11task3";
 import Dashboard from "../React/Dashboard";
 import Day11task4 from "../React/Day11task4";
 import Dashboarde from "../React/Dashboarde";
+import Day11task5 from "../React/day11task5";
+import Day11login from "../React/Day11login";
+import Day11dash from "../React/Day11dash";
 const Routess = () => {
   return (
     <>
@@ -32,6 +35,9 @@ const Routess = () => {
     <Route path="/Day11task4" element={<Day11task4/>} />
     <Route path="/Dashboard" element={<Dashboard/>} />
     <Route path="/Dashboarde" element={<Dashboarde/>} />
+    <Route path="/Day11task5" element={<Day11task5/>} />
+    <Route path="/Day11login" element={<Day11login/>} />
+    <Route path="/Day11dash" element={<Day11dash/>} />
 
   </Routes>
 
