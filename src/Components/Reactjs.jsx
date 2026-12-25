@@ -8,7 +8,7 @@ const Reactjs = () => (
       <Link className="back-link" to="/" aria-label="Back home">&#8592;</Link>
     </header>
     <section className="lessons-content">
-      <h1 className="lessons-title">React<br /><span>Revision</span><i>.</i></h1>
+      <h1 className="lessons-title">React<br /><span>Backend</span><i>.</i></h1>
       <div className="lesson-grid">
         <Link to="/Day8task1" className="lesson-card">
           <span className="lesson-number">08</span>
@@ -20,6 +20,13 @@ const Reactjs = () => (
         <Link to="/Day9task1" className="lesson-card">
           <span className="lesson-number">09</span>
           <span className="lesson-title">Day-9 <b>Task-1</b></span>
+          <span className="lesson-action">View <i aria-hidden="true">&#8599;</i></span>
+        </Link>
+      </div>
+      <div className="lesson-grid">
+        <Link to="/Day9task2" className="lesson-card">
+          <span className="lesson-number">09</span>
+          <span className="lesson-title">Day-9 <b>Task-2</b></span>
           <span className="lesson-action">View <i aria-hidden="true">&#8599;</i></span>
         </Link>
       </div>
