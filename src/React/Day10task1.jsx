@@ -1,8 +1,9 @@
 import { useState } from "react";
+import Day10task2 from "./Day10task2";
 
 const emptyUser = { username: "", userage: "", useremail: "" };
 
-const Day10task1 = () => {
+const Task1 = () => {
   const [userdata, setUserData] = useState(emptyUser);
   const [arr, setArr] = useState([]);
 
@@ -85,6 +86,51 @@ const Day10task1 = () => {
         <p className="mt-6 text-sm text-gray-500">Total users: {arr.length}</p>
       </section>
     </main>
+  );
+};
+
+const Day10task1 = () => {
+  const [activeTask, setActiveTask] = useState(1);
+
+  const tasks = [
+    { id: 1, label: "Task 1" },
+    { id: 2, label: "Task 2" },
+  ];
+
+  const renderTask = () => {
+    switch (activeTask) {
+      case 1:
+        return <Task1 />;
+      case 2:
+        return <Day10task2 />;
+      default:
+        return <Task1 />;
+    }
+  };
+
+  return (
+    <div className="flex flex-col min-h-screen bg-gray-50">
+      <nav className="sticky top-0 z-50 flex flex-wrap items-center justify-center gap-3 px-6 py-4 bg-white/95 backdrop-blur border-b border-slate-200">
+        {tasks.map((task) => (
+          <button
+            key={task.id}
+            type="button"
+            onClick={() => setActiveTask(task.id)}
+            className={`px-5 py-2 rounded-lg text-sm font-semibold border transition cursor-pointer ${
+              activeTask === task.id
+                ? "bg-slate-900 text-white border-slate-900 shadow-sm"
+                : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100 hover:text-slate-900"
+            }`}
+          >
+            {task.label}
+          </button>
+        ))}
+      </nav>
+
+      <div className="flex-1 w-full">
+        {renderTask()}
+      </div>
+    </div>
   );
 };
 

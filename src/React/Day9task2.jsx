@@ -65,7 +65,7 @@ const Day9task2 = () => {
   };
 
   const styles = {
-    page: { minHeight: "100vh", padding: "48px 20px", boxSizing: "border-box", background: "#fff", color: "#1f2937", fontFamily: "Arial, sans-serif" },
+    page: { padding: "32px 20px 48px", boxSizing: "border-box", background: "#fff", color: "#1f2937", fontFamily: "Arial, sans-serif" },
     content: { maxWidth: "760px", margin: "0 auto" },
     title: { margin: "0 0 8px", color: "#111827", fontSize: "30px" },
     intro: { margin: "0 0 28px", color: "#6b7280" },
