@@ -23,6 +23,11 @@ import Day12task5 from "../React/Day12task5";
 import Day14task1 from "../React/Day14task1";
 import Day14task2 from "../React/Day14task2";
 import Day14task3 from "../React/Day14task3";
+import Registertask1 from "../React/Day15/Registertask1";
+import Logintask1 from "../React/Day15/Logintask1";
+import Dashboardtask1 from "../React/Day15/Dashboardtask1";
+import CRUD from "../React/Day15/CRUD";
+import ProductApi from "../React/Day15/ProductApi";
 const Routess = () => {
   return (
     <>
@@ -54,7 +59,11 @@ const Routess = () => {
     <Route path="/Day14task1" element={<Day14task1/>} />
     <Route path="/Day14task2" element={<Day14task2/>} />
     <Route path="/Day14task3" element={<Day14task3/>} />
-
+    <Route path="/Registertask1" element={<Registertask1/>} />
+    <Route path="/Logintask1" element={<Logintask1/>} />
+    <Route path="/Dashboardtask1" element={<Dashboardtask1/>} />
+    <Route path="/CRUD" element={<CRUD/>} />
+    <Route path="/ProductApi" element={<ProductApi/>} />
   </Routes>
 
 
