@@ -12,15 +12,21 @@ const Dashboardtask1 = () => {
 
   if (!loggedData) {
     return (
-      <main className="flex min-h-screen flex-col items-center justify-center gap-6 bg-stone-100 px-4 py-10 text-slate-800">
+      <main className="flex min-h-screen flex-col items-center justify-center gap-6 bg-[#f3f6f4] bg-[radial-gradient(ellipse_at_top,#d7ece4_0%,transparent_58%)] px-4 py-10 text-slate-800">
         <Task15Nav />
-        <section className="w-full max-w-lg rounded-lg border border-stone-200 bg-white px-6 py-10 text-center shadow-sm sm:px-10">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-amber-700">Private area</p>
-          <h1 className="font-serif text-3xl font-semibold tracking-tight text-slate-900">Please sign in</h1>
-          <p className="mt-2 text-sm leading-6 text-slate-600">Sign in to view your account dashboard.</p>
+        <section className="w-full max-w-lg rounded-2xl border border-emerald-950/10 bg-white px-6 py-10 text-center shadow-[0_14px_40px_-18px_rgba(6,78,59,0.2)] sm:px-10">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700">
+            Private area
+          </p>
+          <h1 className="font-serif text-3xl font-semibold tracking-tight text-slate-900">
+            Please sign in
+          </h1>
+          <p className="mt-2 text-sm leading-6 text-slate-600">
+            Sign in to view your account dashboard.
+          </p>
           <button
             onClick={() => navigate("/Logintask1")}
-            className="mt-7 rounded-md bg-slate-800 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-500 focus:ring-offset-2"
+            className="mt-7 cursor-pointer rounded-xl bg-emerald-900 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-800 focus:outline-none focus:ring-4 focus:ring-emerald-500/25"
           >
             Go to sign in
           </button>
@@ -30,36 +36,56 @@ const Dashboardtask1 = () => {
   }
 
   return (
-    <main className="min-h-screen bg-stone-100 px-4 py-10 text-slate-800 sm:py-12">
+    <main className="min-h-screen bg-[#f3f6f4] bg-[radial-gradient(ellipse_at_top,#d7ece4_0%,transparent_58%)] px-4 py-10 text-slate-800 sm:py-12">
       <div className="mx-auto max-w-3xl">
-        <div className="mb-6 flex justify-center"><Task15Nav /></div>
-        <header className="mb-8 flex items-center justify-between border-b border-stone-300 pb-4">
-          <p className="font-serif text-lg font-semibold tracking-tight text-slate-900">My account</p>
+        <div className="mb-7 flex justify-center">
+          <Task15Nav />
+        </div>
+        <header className="mb-6 flex items-center justify-between border-b border-emerald-950/10 pb-4">
+          <p className="font-serif text-lg font-semibold tracking-tight text-slate-900">
+            My account
+          </p>
           <button
             onClick={handleLogout}
-            className="rounded-md border border-stone-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition hover:border-slate-500 hover:text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2"
+            className="cursor-pointer rounded-xl border border-emerald-950/15 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm transition hover:border-emerald-700 hover:text-emerald-900"
           >
             Sign out
           </button>
         </header>
 
-        <section className="rounded-lg border border-stone-200 bg-white px-6 py-8 shadow-sm sm:px-10 sm:py-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-700">Account overview</p>
-          <h1 className="mt-3 font-serif text-3xl font-semibold tracking-tight text-slate-900">
-            Welcome, {loggedData.UserName}!
-          </h1>
-          <p className="mt-2 text-sm leading-6 text-slate-600">You are successfully signed in.</p>
+        <section className="overflow-hidden rounded-2xl border border-emerald-950/10 bg-white shadow-[0_14px_40px_-18px_rgba(6,78,59,0.2)]">
+          <div className="bg-emerald-900 px-6 py-8 text-white sm:px-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-200">
+              Account overview
+            </p>
+            <h1 className="mt-2 font-serif text-3xl font-semibold tracking-tight">
+              Welcome, {loggedData.UserName}!
+            </h1>
+            <p className="mt-1.5 text-sm text-emerald-100/85">
+              You are successfully signed in.
+            </p>
+          </div>
 
-          <div className="mt-8 border-t border-stone-200 pt-6">
-            <h2 className="text-sm font-semibold text-slate-900">Account details</h2>
+          <div className="px-6 py-7 sm:px-10">
+            <h2 className="text-sm font-semibold text-slate-900">
+              Account details
+            </h2>
             <dl className="mt-4 grid gap-4 sm:grid-cols-2">
-              <div>
-                <dt className="text-xs font-medium uppercase tracking-wide text-slate-500">Name</dt>
-                <dd className="mt-1 text-sm text-slate-800">{loggedData.UserName}</dd>
+              <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
+                <dt className="text-xs font-medium uppercase tracking-wide text-emerald-700">
+                  Name
+                </dt>
+                <dd className="mt-1 text-sm font-medium text-slate-900">
+                  {loggedData.UserName}
+                </dd>
               </div>
-              <div>
-                <dt className="text-xs font-medium uppercase tracking-wide text-slate-500">Email address</dt>
-                <dd className="mt-1 break-all text-sm text-slate-800">{loggedData.UserEmail}</dd>
+              <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
+                <dt className="text-xs font-medium uppercase tracking-wide text-emerald-700">
+                  Email address
+                </dt>
+                <dd className="mt-1 break-all text-sm font-medium text-slate-900">
+                  {loggedData.UserEmail}
+                </dd>
               </div>
             </dl>
           </div>
