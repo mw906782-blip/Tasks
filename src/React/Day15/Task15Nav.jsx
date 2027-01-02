@@ -6,6 +6,8 @@ const tasks = [
   { label: "Task 3", to: "/ProductApi" },
   { label: "Task 4", to: "/Producttask4" },
   { label: "Task 5", to: "/Paginationtask5" },
+  { label: "Task 6", to: "/Task" },
+  { label: "Task 7", to: "/Day15task7" },
 ];
 
 const Task15Nav = () => {
@@ -17,13 +19,7 @@ const Task15Nav = () => {
       className="flex flex-wrap items-center justify-center gap-1.5 rounded-2xl border border-emerald-950/10 bg-white/85 p-1.5 shadow-[0_8px_24px_-12px_rgba(6,78,59,0.18)] backdrop-blur-md"
     >
       {tasks.map((task) => {
-        const isActive =
-          task.to === "/Registertask1"
-            ? pathname !== "/CRUD" &&
-              pathname !== "/ProductApi" &&
-              pathname !== "/Producttask4" &&
-              pathname !== "/Paginationtask5"
-            : pathname === task.to;
+        const isActive = pathname === task.to;
 
         return (
           <NavLink
